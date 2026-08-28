@@ -1,0 +1,123 @@
+{
+  "emails": [
+    {
+      "id": "email_msg_001",
+      "thread_id": "thread_001",
+      "from": "ahmed.khan@company.org",
+      "from_name": "Ahmed Khan",
+      "to": "user@company.org",
+      "subject": "Project Sprint Planning Meeting",
+      "date": "2026-08-20 20:26:39",
+      "body": "Hi,\n\nCan we have our Project Sprint Planning meeting tomorrow (2026-08-21) at 3:00 PM? We need to finalize the sprint goals, review backlog items, and assign tasks.\n\nLocation: Google Meet / Conference Room B\nDuration: 1 hour.\n\nBest,\nAhmed",
+      "snippet": "Can we have our Project Sprint Planning meeting tomorrow at 3:00 PM?",
+      "is_unread": true,
+      "labels": [
+        "INBOX",
+        "UNREAD",
+        "IMPORTANT"
+      ]
+    },
+    {
+      "id": "email_msg_002",
+      "thread_id": "thread_002",
+      "from": "ali.raza@partner.io",
+      "from_name": "Ali Raza",
+      "to": "user@company.org",
+      "subject": "Project Update: Q3 Deliverables",
+      "date": "2026-08-20 17:26:39",
+      "body": "Hello,\n\nHere is the latest progress update on the API integration modules. All microservices are now passing integration tests. Let's sync sometime tomorrow afternoon if you are free.\n\nRegards,\nAli",
+      "snippet": "Here is the latest progress update on the API integration modules...",
+      "is_unread": true,
+      "labels": [
+        "INBOX",
+        "UNREAD"
+      ]
+    },
+    {
+      "id": "email_msg_003",
+      "thread_id": "thread_003",
+      "from": "sarah.connor@agency.com",
+      "from_name": "Sarah Connor",
+      "to": "user@company.org",
+      "subject": "Weekly Marketing & Design Review",
+      "date": "2026-08-19 22:26:39",
+      "body": "Hi Team,\n\nPlease review the attached slide deck for the upcoming product launch before our sync.\n\nThanks,\nSarah",
+      "snippet": "Please review the attached slide deck for the upcoming product launch...",
+      "is_unread": false,
+      "labels": [
+        "INBOX"
+      ]
+    },
+    {
+      "id": "email_msg_004",
+      "thread_id": "thread_004",
+      "from": "hr@company.org",
+      "from_name": "HR Department",
+      "to": "user@company.org",
+      "subject": "Company All-Hands Meeting Announcement",
+      "date": "2026-08-18 22:26:39",
+      "body": "Reminder: The monthly All-Hands meeting will be held on Friday at 4:00 PM.",
+      "snippet": "Reminder: The monthly All-Hands meeting will be held on Friday...",
+      "is_unread": false,
+      "labels": [
+        "INBOX"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "cal_evt_001",
+      "summary": "Team Daily Standup",
+      "description": "Daily sync on engineering blockers and tasks.",
+      "start": "2026-08-21T10:00:00",
+      "end": "2026-08-21T10:30:00",
+      "location": "Virtual Meet",
+      "attendees": [
+        "team@company.org",
+        "user@company.org"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "cal_evt_002",
+      "summary": "Lunch with Design Team",
+      "description": "Casual lunch sync.",
+      "start": "2026-08-21T12:30:00",
+      "end": "2026-08-21T13:30:00",
+      "location": "Cafeteria",
+      "attendees": [
+        "design@company.org",
+        "user@company.org"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "cal_evt_003",
+      "summary": "Client Architecture Review",
+      "description": "Deep dive into cloud migration with client stakeholders.",
+      "start": "2026-08-21T16:00:00",
+      "end": "2026-08-21T17:00:00",
+      "location": "Boardroom A",
+      "attendees": [
+        "client@partner.com",
+        "user@company.org"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "cal_evt_004",
+      "summary": "Weekly 1-on-1 with Lead",
+      "description": "Performance and mentorship check-in.",
+      "start": "2026-08-20T15:00:00",
+      "end": "2026-08-20T15:45:00",
+      "location": "Office 402",
+      "attendees": [
+        "lead@company.org",
+        "user@company.org"
+      ],
+      "status": "confirmed"
+    }
+  ],
+  "drafts": [],
+  "updated_at": "2026-08-20T22:26:39.794751"
+}
